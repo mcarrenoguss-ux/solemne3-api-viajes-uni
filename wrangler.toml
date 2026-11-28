@@ -8,7 +8,7 @@ compatibility_flags = ["python_workers", "disable_python_external_sdk"]
 [[d1_databases]]
 binding = "DB"
 database_name = "solemne3-db"
-database_id = database_id = "0da2f3c5-6a6f-4b04-8ce3-97cfa32b0eaa"
+database_id = "0da2f3c5-6a6f-4b04-8ce3-97cfa32b0eaa"
 
 # Límite de peticiones: 25 cada 10 segundos por IP (unas 2,5 por segundo)
 [[ratelimits]]
